@@ -1,0 +1,9 @@
+{% extends 'store/base.html' %}
+{% block content %}
+<h1>Products</h1>
+<div class='product-grid'>
+{% for p in products %}
+<div class='product-card'><a href="{% url 'store:product_detail' p.slug %}"><img src="{{ p.image_src }}" alt="{{ p.name }}"><h3>{{ p.name }}</h3></a><p class='price'>₹ {{ p.price }}</p><form action="{% url 'store:add_to_cart' p.id %}" method='post'>{% csrf_token %}<input name='qty' type='number' value='1' min='1' class='qty-input'><button type='submit' class='btn'>Add to Cart</button><a class='btn small' href="{% url 'store:product_detail' p.slug %}">View</a></form></div>
+{% endfor %}
+</div>
+{% endblock %}

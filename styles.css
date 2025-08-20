@@ -1,0 +1,21 @@
+body { font-family: Arial, sans-serif; background:#f3f3f3; margin:0; }
+.navbar { display:flex; justify-content:space-between; align-items:center; padding:12px 24px; background:#fff; border-bottom:1px solid #ddd; position:sticky; top:0; z-index:10; }
+.brand a { font-weight:700; color:#111; text-decoration:none; font-size:1.2rem; }
+.nav-right a { margin-left:12px; text-decoration:none; color:#111; }
+.container { max-width:1200px; margin:20px auto; padding:0 16px; }
+.product-grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(220px,1fr)); gap:18px; }
+.product-card { background:#fff; padding:12px; border-radius:6px; box-shadow:0 1px 2px rgba(0,0,0,0.05); text-align:left; }
+.product-card img { width:100%; height:180px; object-fit:cover; border-radius:4px; }
+.product-card h3 { font-size:1rem; margin:8px 0; }
+.price { color:#B12704; font-weight:700; margin-bottom:8px; }
+.qty-input { width:72px; padding:6px; }
+.btn { background:#ff9900; color:#fff; padding:8px 12px; border-radius:4px; text-decoration:none; border:none; cursor:pointer; }
+.btn.small { padding:6px 8px; font-size:0.9rem; }
+.product-detail { display:grid; grid-template-columns: 1fr 1fr; gap:20px; }
+.product-detail img { width:100%; border-radius:6px; }
+.cart-table { width:100%; border-collapse:collapse; background:#fff; padding:8px; }
+.cart-table th, .cart-table td { padding:10px; border-bottom:1px solid #eee; text-align:left; }
+.subtotal { text-align:right; font-size:1.2rem; font-weight:700; margin-top:12px; }
+.checkout-wrapper { display:grid; grid-template-columns:2fr 1fr; gap:24px; }
+.footer { text-align:center; padding:18px; color:#666; margin-top:40px; }
+.messages .msg { padding:10px; margin-bottom:10px; background:#fffbeb; border-left:4px solid #ffd54f; }

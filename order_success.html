@@ -1,0 +1,4 @@
+{% extends 'store/base.html' %}
+{% block content %}
+<h1>Order Placed!</h1><p>Your order number is <strong>#{{ order.id }}</strong>. We will email you at {{ order.email }}.</p><a href="{% url 'store:home' %}" class='btn'>Continue shopping</a>
+{% endblock %}
